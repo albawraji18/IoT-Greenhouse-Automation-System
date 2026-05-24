@@ -28,7 +28,8 @@ All system statuses and sensor data are displayed live on an I2C LCD screen.
 
 ## Circuit Diagram
 
-![Uploading circuit.png…]()
+<img width="1017" height="926" alt="circuit" src="https://github.com/user-attachments/assets/98fe2db8-358d-4948-9104-5a7b5afddfef" />
+
 
 ## Project Goal
 The goal of this project is to improve greenhouse efficiency using IoT and automation technologies.
